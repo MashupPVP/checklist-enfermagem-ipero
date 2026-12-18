@@ -320,7 +320,7 @@
         <div class="grade">
           <label class="campo"><span>Viatura (VTR)</span><select id="vtr"></select></label>
           <label class="campo"><span>Profissional</span><select id="profissional"></select></label>
-          <label class="campo"><span>COREN</span><input type="text" id="coren" inputmode="numeric" autocomplete="off" placeholder="Ex.: 942.806 ou 942806"></label>
+          <label class="campo"><span>COREN</span><input type="text" id="coren" inputmode="numeric" autocomplete="off" placeholder="Ex.: 123.456 ou 123456"></label>
         </div>
       </div>
 
@@ -671,7 +671,7 @@ function somarDias(iso, n) {
   const [a, m, d] = iso.split("-").map(Number);
   return new Date(Date.UTC(a, m - 1, d + n)).toISOString().slice(0, 10);
 }
-// COREN: aceita com ou sem pontos, traço, espaço ("942.806" = "942806").
+// COREN: aceita com ou sem pontos, traço, espaço ("123.456" = "123456").
 function soDigitos(t) { return String(t || "").replace(/\D/g, ""); }
 function pendencias(reg) { return reg.itens.filter((i) => i.s === "FALTA" || i.s === "QTD"); }
 
